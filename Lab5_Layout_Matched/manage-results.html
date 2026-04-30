@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset='UTF-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Manage Results</title>
+    <link rel='stylesheet' href='https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css'>
+    <link rel='stylesheet' href='https://cdn.datatables.net/1.13.6/css/jquery.dataTables.min.css'>
+    <link rel='stylesheet' href='css/style.css'>
+</head>
+
+<body>
+    <div class='container-fluid'>
+        <div class='row'>
+            <div class='col-md-2 sidebar p-0'>
+                <div class='sidetoplogo'><img src="Suza.Logo.JPG" id="SideLogoImg"></div>
+                <a href='dashboard.html'>Dashboard</a>
+                <a href='manage-users.html'>Manage Users</a>
+                <a href='manage-students.html'>Manage Students</a>
+                <a href='manage-courses.html'>Manage Courses</a>
+                <a href='manage-allocation.html'>Manage Allocations</a>
+                <a href='manage-results.html'>Manage Results</a>
+            </div>
+            <div class='col-md-10 p-0'>
+                <div class='topbar d-flex justify-content-between'><button class='btn btn-primary btn-sm'>☰</button>
+                    <div class='dropdown'><a class='dropdown-toggle text-dark text-decoration-none'
+                            data-bs-toggle='dropdown'>Admin Name</a>
+                        <ul class='dropdown-menu'>
+                            <li><a class='dropdown-item'>Change Password</a></li>
+                            <li><a class='dropdown-item'>Change Profile</a></li>
+                            <li><a class='dropdown-item' href='index.html'>Logout</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class='content'>
+                    <h4>Manage Results</h4>
+
+                    <div class='table-card'>
+                        <button class='btn btn-success mb-2 me-2' data-bs-toggle='modal'
+                            data-bs-target='#uploadModal'>Upload Result</button>
+                        <button class='btn btn-info mb-2' data-bs-toggle='modal' data-bs-target='#viewModal'>View
+                            Results</button>
+                        <table class='table table-bordered datatable'>
+                            <thead>
+                                <tr>
+                                    <th>Student</th>
+                                    <th>Course</th>
+                                    <th>Score</th>
+                                    <th>Grade</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>SHEE LUKU</td>
+                                    <td>RM822</td>
+                                    <td>89</td>
+                                    <td>A</td>
+                                </tr>
+                                <tr>
+                                    <td>AHMED ZIZU</td>
+                                    <td>MT822</td>
+                                    <td>79</td>
+                                    <td>A</td>
+                                </tr>
+                                <tr>
+                                    <td>ABDUL GRIZZY</td>
+                                    <td>WT822</td>
+                                    <td>93</td>
+                                    <td>A</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class='modal fade' id='uploadModal'>
+                        <div class='modal-dialog'>
+                            <div class='modal-content'>
+                                <div class='modal-header'>
+                                    <h5>Upload Result</h5>
+                                </div>
+                                <div class='modal-body'>
+                                    <input class='form-control mb-2' placeholder='Student'><input
+                                        class='form-control mb-2' placeholder='Course'><input class='form-control'
+                                        placeholder='Score'>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class='modal fade' id='viewModal'>
+                        <div class='modal-dialog'>
+                            <div class='modal-content'>
+                                <div class='modal-header'>
+                                    <h5>Course Results</h5>
+                                </div>
+                                <div class='modal-body'>Sample result preview for selected allocation.</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class='footer'>© 2025 The State University of Zanzibar | Version 1.0.2</div>
+                </div>
+            </div>
+        </div>
+        <script src='https://code.jquery.com/jquery-3.7.0.js'></script>
+        <script src='https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js'></script>
+        <script src='https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js'></script>
+        <script src='js/script.js'></script>
+</body>
+
+</html>
